@@ -3,9 +3,9 @@ control_structure -> for_loop control_structure | switch_case control_structure 
 
 
 declarations -> decl_stmt | decl_stmt declarations
-decl_stmt -> data_type var_list ;
+decl_stmt -> data_type var_list
 data_type -> int | float | char | double | long long | long double
-var_list -> identifier | assign_stmt | identifier, var_list | assign_stmt, var_list
+var_list -> identifier; | assign_stmt; | identifier, var_list | assign_stmt, var_list
 
 
 for_loop -> for(decl_stmt; conditions; inc_dec) {statements}
@@ -29,7 +29,7 @@ statements -> stmt statements | 
 stmt -> assign_stmt ;
 assign_stmt -> identifier = expression 
 
-expression = operand | operand arith_op expression
+expression = operand | (expression) | expression arith_op expression
 arith_op -> + | - | * | / | %
 
 
