@@ -32,14 +32,14 @@ def show_lexer_details():
     print("\n========== TOKENS TABLE ==========")
 
     print(
-        f"{'KIND':<15} | {'LEXEME':<15} | "
+        f"{'LEXEME':<15} | "
         f"{'TYPE':<20} | {'LINE:COL':<10}"
     )
     print("-" * 70)
 
     for kind, lexeme, line, col, typ in lexer.tokens:
         print(
-            f"{kind:<15} | {lexeme:<15} | "
+            f"{lexeme:<15} | "
             f"{typ:<20} | {line}:{col}"
         )
 
