@@ -1,4 +1,5 @@
 import re
+from pathlib import Path
 
 
 keywords = ["int", "float", "char", "double", "long", "for", "switch", "case", "break", "default"]
@@ -20,7 +21,7 @@ scope_stack = ["global"]
 brace_stack = []
 for_pending = False
 
-path = "data/code.txt"
+path = Path(__file__).resolve().parent.parent / "data" / "code.txt"
 
 with open(path, "r") as code_file:
     line_cnt = 0
