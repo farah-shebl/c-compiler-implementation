@@ -1,4 +1,4 @@
-# C Compiler Implementation (Lexer, Parser & Semantic Analyser)
+# C Compiler Front-End Implementation (Lexer, Parser & Semantic Analyser)
 ## Systems Programming Project; Fall 2026; Semester 5
 ### Team members
 Farah Mohamed Hamdy         (241007251)
