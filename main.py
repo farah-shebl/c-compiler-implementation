@@ -28,7 +28,7 @@ def show_lexer_details():
     # LINE COUNT
     print(f"\nTOTAL LINE COUNT: {lexer.line_cnt}")
 
-    # 1. TOKENS TABLE
+    # 1. TOKENS TABLEcc
     print("\n========== TOKENS TABLE ==========")
 
     print(
@@ -77,17 +77,12 @@ def show_lexer_details():
     else:
         print("No lexical errors found.")
 
-    print("\n" + "=" * 65)
-    print("                 END OF LEXICAL ANALYSIS")
-    print("=" * 65)
+    
 
 
 def check_lexer():
 
-    print("\n========== LEXICAL ANALYSIS ==========")
-
-
-
+    
     if lexer.lex_errors:
         print("\nLEXICAL ANALYSIS: REJECTED")
         return False
